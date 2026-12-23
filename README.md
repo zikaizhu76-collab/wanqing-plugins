@@ -10,6 +10,9 @@
 | dsh-plugin-wanqing-diary | 日记、记事本、牵挂账本 | 2/2 |
 | dsh-plugin-wanqing-emotion-memory | 三层情绪、共情闸门、记忆置信度/过期/隔离、社交距离 | 3/3 |
 | dsh-plugin-wanqing-expression | 句长对齐、黑话先审、今日馋、谐音唤醒、表达许可 | 3/3 |
+| dsh-plugin-wanqing-recall | 语义召回（轻量版，不用向量模型按意思找记忆） | 2/2 |
+| dsh-plugin-wanqing-groupair | 群聊读空气：攒回、插话时机、冷场救场 | 2/2 |
+| dsh-plugin-wanqing-rhythm | 生活节律：作息状态、主动分享选题 | 2/2 |
 | astrbot_plugin_wanqing_heartbeat | AstrBot 版心跳（同逻辑 Python 版） | 核心通过 |
 
 每个 DSH 插件目录内 `npm test` 可自测（零依赖）。核心都是纯函数，平台外壳只接线。
