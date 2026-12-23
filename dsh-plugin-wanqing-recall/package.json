@@ -1,0 +1,31 @@
+{
+  "name": "dsh-plugin-wanqing-recall",
+  "version": "0.1.0",
+  "description": "婉清语义召回：中文二元组余弦相似+重要度/新鲜度/情绪加权，不用向量模型也能按意思找记忆（原创，无依赖）",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/core.test.js"
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wanqing",
+    "companion"
+  ]
+}

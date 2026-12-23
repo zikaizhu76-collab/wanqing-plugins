@@ -1,0 +1,31 @@
+{
+  "name": "dsh-plugin-wanqing-groupair",
+  "version": "0.1.0",
+  "description": "婉清群聊读空气：攒回、插话时机、冷场救场、刷屏抑制（原创，无依赖）",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/core.test.js"
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wanqing",
+    "companion"
+  ]
+}

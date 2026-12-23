@@ -1,0 +1,31 @@
+{
+  "name": "dsh-plugin-wanqing-rhythm",
+  "version": "0.1.0",
+  "description": "婉清生活节律：作息状态、主动分享选题、精力曲线（原创，无依赖）",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/core.test.js"
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wanqing",
+    "companion"
+  ]
+}
