@@ -1,0 +1,30 @@
+{
+  "name": "dsh-plugin-wanqing-diary",
+  "version": "0.1.0",
+  "description": "婉清日记与牵挂账本：记事本、日记、跨天回看、牵挂到期提醒（原创，无依赖）",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/core.test.js"
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wanqing",
+    "companion"
+  ]
+}

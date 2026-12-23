@@ -1,0 +1,8 @@
+# 把婉清心跳挂进 DSH（原创插件）
+- insert:
+    - id: wanqing-heartbeat
+      name: dsh-plugin-wanqing-heartbeat
+      config:
+        maxLoopSeconds: 180
+        minCount: 3
+        idleSeconds: 20

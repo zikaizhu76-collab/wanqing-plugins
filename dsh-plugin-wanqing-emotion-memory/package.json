@@ -1,0 +1,30 @@
+{
+  "name": "dsh-plugin-wanqing-emotion-memory",
+  "version": "0.1.0",
+  "description": "婉清情绪与记忆：三层情绪、共情闸门、记忆证据置信度过期遗忘、社交距离认人隔离（原创，无依赖）",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/core.test.js"
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wanqing",
+    "companion"
+  ]
+}

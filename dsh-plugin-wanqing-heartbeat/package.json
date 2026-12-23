@@ -1,0 +1,37 @@
+{
+  "description": "婉清心跳：防视频循环、主动闸门、情绪衰减、记忆召回、群聊攒回（原创，无依赖）",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./core": "./lib/core.js"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wanqing",
+    "companion"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "name": "dsh-plugin-wanqing-heartbeat",
+  "scripts": {
+    "test": "node --test tests/core.test.js"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

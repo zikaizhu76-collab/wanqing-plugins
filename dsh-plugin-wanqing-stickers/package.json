@@ -1,0 +1,30 @@
+{
+  "description": "婉清表情包库：先审后收、按情绪挑、冷却防刷屏（原创，无依赖）",
+  "license": "MIT",
+  "main": "index.js",
+  "name": "dsh-plugin-wanqing-stickers",
+  "scripts": {
+    "test": "node --test tests/core.test.js"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "index.js",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wanqing",
+    "companion"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "dsh-plugin-wanqing-expression",
+  "version": "0.1.0",
+  "description": "婉清表达：句长对齐、黑话词表、兴趣今日馋、谐音唤醒、表达许可、文字表情转换（原创，无依赖）",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/core.test.js"
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wanqing",
+    "companion"
+  ]
+}
