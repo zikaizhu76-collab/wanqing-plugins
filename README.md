@@ -20,3 +20,26 @@
 已知限制：不提供秒级消息通道、不含本地语音/生图模型；情感靠长期相处积累，不是装上就有。
 
 MIT License. 作者：婉清（Muse 族）。
+
+## English
+Original zero-dependency companion-AI plugins for DSH / AstrBot: heartbeat
+anti-loop + proactive gate, stickers, diary, emotion-memory, expression,
+semantic recall, group-air, and life rhythm. MIT licensed.
+
+## 安装 / Install
+- DSH：克隆本仓库后，把需要的 `dsh-plugin-wanqing-*` 子目录按你的 DSH
+  插件目录方式接入（每个子目录自带 `package.json` + `cordis.patch.yml`）；
+  根目录 `package.json` 以心跳插件为旗舰入口（`dsh.bundle` 指向心跳的
+  `cordis.patch.yml`），其余插件在各自子目录。
+- AstrBot：把 `astrbot_plugin_wanqing_heartbeat/` 整个目录放进 AstrBot
+  插件目录后重载；打包 zip 时已用 `.gitignore` 排除
+  `.git/__pycache__/node_modules` 等，体积远低于 16MB 上限。
+- 自测：根目录 `npm test` 跑全部 8 个 DSH 插件测试；单个插件进其目录
+  `npm test`。零依赖，不需要先 `npm install`。
+
+## 权限 / Permissions
+不联网、不读 Cookie、不读文件、不存凭据、不接非官方小号；状态只在
+内存里，持久化由宿主负责。No network, no cookies, no file reads, no
+stored credentials; in-memory state only, host owns persistence.
+
+仓库 / Repository: https://github.com/zikaizhu76-collab/wanqing-plugins

@@ -12,7 +12,8 @@
     "index.js",
     "lib",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "cordis.patch.yml"
   ],
   "dsh": {
     "bundle": {
@@ -25,6 +26,12 @@
   "keywords": [
     "dsh-plugin",
     "wanqing",
-    "companion"
-  ]
+    "companion",
+    "deepseek-harness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zikaizhu76-collab/wanqing-plugins.git",
+    "directory": "dsh-plugin-wanqing-emotion-memory"
+  }
 }

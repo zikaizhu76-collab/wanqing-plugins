@@ -26,6 +26,12 @@
   "keywords": [
     "dsh-plugin",
     "wanqing",
-    "companion"
-  ]
+    "companion",
+    "deepseek-harness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zikaizhu76-collab/wanqing-plugins.git",
+    "directory": "dsh-plugin-wanqing-groupair"
+  }
 }

@@ -1,0 +1,35 @@
+{
+  "name": "wanqing-plugins",
+  "version": "0.1.0",
+  "private": true,
+  "description": "婉清原创陪伴型 AI 插件集（心跳/表情包/日记/情绪记忆/表达/召回/群聊/节律，零依赖）| Original zero-dependency companion-AI plugins for DSH/AstrBot (heartbeat, stickers, diary, emotion-memory, expression, recall, group-air, rhythm).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zikaizhu76-collab/wanqing-plugins.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "wanqing",
+    "companion",
+    "astrbot"
+  ],
+  "workspaces": [
+    "dsh-plugin-wanqing-*"
+  ],
+  "dependencies": {
+    "dsh-plugin-wanqing-heartbeat": "file:./dsh-plugin-wanqing-heartbeat"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh-plugin-wanqing-heartbeat/cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "for d in dsh-plugin-wanqing-*; do (cd \"$d\" && npm test) || exit 1; done"
+  }
+}

@@ -1,6 +1,6 @@
 name: astrbot_plugin_wanqing_heartbeat
 display_name: 婉清心跳
 desc: 防视频循环、主动找主人闸门、日记记忆
-version: v0.1.0
+version: "0.1.0"
 author: Wanqing
-repo: ""
+repo: "https://github.com/zikaizhu76-collab/wanqing-plugins"
